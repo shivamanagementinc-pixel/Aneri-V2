@@ -28,6 +28,10 @@ a{color:inherit;}
 .logo:focus-visible{outline:3px solid var(--sage);outline-offset:5px;border-radius:4px;}
 .logo .the{color:#9aa39a;font-weight:400;}
 .logo .funders{color:var(--forest);font-weight:800;}
+.brand-lockup{display:flex;align-items:center;gap:14px;}
+.lockup-divider{width:1px;height:28px;background:var(--border);}
+.brx-logo{height:30px;width:auto;display:block;}
+.footer-bottom .licence-line{font-weight:600;color:var(--forest);}
 .logo .dot{width:7px;height:7px;background:var(--sage);border-radius:50%;margin-left:3px;align-self:flex-start;margin-top:6px;}
 .nav-links{display:flex;gap:30px;align-items:center;}
 .nav-links a{color:#4b5563;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;}
@@ -63,13 +67,18 @@ a{color:inherit;}
   .nav-login{display:none;}
   .footer-grid{grid-template-columns:1fr 1fr;}
 }
+.nav .brand-lockup{margin-right:28px;}
+.nav{gap:24px;}
+@media (max-width:1340px){.nav{gap:16px;}.nav-links{gap:15px;}.nav-links a{font-size:13px;}.nav .brand-lockup{margin-right:8px;}.nav-actions{gap:8px;}}
+@media (max-width:1180px){.nav-links{display:none;}}
+@media (max-width:640px){.nav{gap:8px;}.nav .brand-lockup{margin-right:0;gap:7px;}.brx-logo{height:20px;max-width:84px;object-fit:contain;}.lockup-divider{height:18px;}.nav .logo{font-size:18px;}.nav-cta{padding:9px 11px;font-size:12.5px;}}
 </style>
 </head>
 <body>
 
 <div class="wrap">
   <nav class="nav">
-    <a href="/" class="logo" aria-label="The Funders home"><span class="the">the</span><span class="funders">funders</span><span class="dot"></span></a>
+    <div class="brand-lockup"><a href="/" class="logo" aria-label="The Funders home"><span class="the">the</span><span class="funders">funders</span><span class="dot"></span></a><span class="lockup-divider" aria-hidden="true"></span><img class="brx-logo" src="/assets/logos/brx-mortgage.png" alt="BRX Mortgage Inc." width="140" height="30"></div>
     <div class="nav-links">
       <a href="/#who-we-help">Who We Help</a>
       <a href="/#report-tool">Financing Report</a>
@@ -91,7 +100,7 @@ a{color:inherit;}
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="/" class="logo" aria-label="The Funders home"><span class="the">the</span><span class="funders">funders</span><span class="dot"></span></a>
+        <div class="brand-lockup"><a href="/" class="logo" aria-label="The Funders home"><span class="the">the</span><span class="funders">funders</span><span class="dot"></span></a><span class="lockup-divider" aria-hidden="true"></span><img class="brx-logo" src="/assets/logos/brx-mortgage.png" alt="BRX Mortgage Inc." width="140" height="30"></div>
         <p>{{ homepage.footer.description }}</p>
       </div>
       <div class="footer-col">
@@ -107,7 +116,7 @@ a{color:inherit;}
         {% for link in homepage.footer.legal_links %}<a href="{{ link.url }}">{{ link.text }}</a>{% endfor %}
       </div>
     </div>
-    <div class="footer-bottom">{{ homepage.footer.licensing }}<br>{{ homepage.footer.copyright }}</div>
+    <div class="footer-bottom"><span class="licence-line">{{ homepage.footer.licensing }}</span><br>{{ homepage.footer.copyright }}</div>
   </div>
 </footer>
 

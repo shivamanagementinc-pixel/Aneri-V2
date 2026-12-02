@@ -16,6 +16,6 @@ legal_links:
     url: "/privacy/"
   - text: "Terms of Use"
     url: "/terms/"
-licensing: "thefunders.ca operates under BRX Mortgage Inc., FSRA Licence #13463."
+licensing: "Aneri Patel, Mortgage Agent Level 1 | BRX Mortgage Inc. | FSRA Licence #13463"
 copyright: "© 2026 thefunders.ca. All rights reserved."
 ---

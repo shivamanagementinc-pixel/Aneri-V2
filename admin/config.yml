@@ -277,7 +277,7 @@ collections:
             fields:
               - { label: "Text", name: "text", widget: "string" }
               - { label: "URL", name: "url", widget: "string" }
-          - { label: "Licensing Disclosure", name: "licensing", widget: "string", default: "thefunders.ca operates under BRX Mortgage Inc., FSRA Licence #13463." }
+          - { label: "Licensing Disclosure", name: "licensing", widget: "string", default: "Aneri Patel, Mortgage Agent Level 1 | BRX Mortgage Inc. | FSRA Licence #13463" }
           - { label: "Copyright Text", name: "copyright", widget: "string", default: "© 2026 thefunders.ca. All rights reserved." }
 
   # ============================================
